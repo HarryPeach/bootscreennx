@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/bootscreennx/precache-manifest.c18880cb4d73bb7709c998936f4028ad.js"
+  "/bootscreennx/precache-manifest.65434c65a97e6ab86d98fcf1ecd9b118.js"
 );
 
 self.addEventListener('message', (event) => {

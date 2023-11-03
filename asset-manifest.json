@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/bootscreennx/static/css/main.1661d9ac.chunk.css",
-    "main.js": "/bootscreennx/static/js/main.06f366a5.chunk.js",
-    "main.js.map": "/bootscreennx/static/js/main.06f366a5.chunk.js.map",
+    "main.js": "/bootscreennx/static/js/main.2d20a402.chunk.js",
+    "main.js.map": "/bootscreennx/static/js/main.2d20a402.chunk.js.map",
     "runtime-main.js": "/bootscreennx/static/js/runtime-main.d1e65ec7.js",
     "runtime-main.js.map": "/bootscreennx/static/js/runtime-main.d1e65ec7.js.map",
     "static/js/2.0a6bb398.chunk.js": "/bootscreennx/static/js/2.0a6bb398.chunk.js",
     "static/js/2.0a6bb398.chunk.js.map": "/bootscreennx/static/js/2.0a6bb398.chunk.js.map",
     "index.html": "/bootscreennx/index.html",
-    "precache-manifest.c18880cb4d73bb7709c998936f4028ad.js": "/bootscreennx/precache-manifest.c18880cb4d73bb7709c998936f4028ad.js",
+    "precache-manifest.65434c65a97e6ab86d98fcf1ecd9b118.js": "/bootscreennx/precache-manifest.65434c65a97e6ab86d98fcf1ecd9b118.js",
     "service-worker.js": "/bootscreennx/service-worker.js",
     "static/css/main.1661d9ac.chunk.css.map": "/bootscreennx/static/css/main.1661d9ac.chunk.css.map",
     "static/js/2.0a6bb398.chunk.js.LICENSE.txt": "/bootscreennx/static/js/2.0a6bb398.chunk.js.LICENSE.txt"
@@ -17,6 +17,6 @@
     "static/js/runtime-main.d1e65ec7.js",
     "static/js/2.0a6bb398.chunk.js",
     "static/css/main.1661d9ac.chunk.css",
-    "static/js/main.06f366a5.chunk.js"
+    "static/js/main.2d20a402.chunk.js"
   ]
 }
